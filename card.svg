@@ -1,56 +1,60 @@
-<svg width="820" height="460" viewBox="0 0 820 460" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect x="1.5" y="1.5" width="817" height="457" rx="14" fill="#1e1e2e" stroke="#45475a" stroke-width="2"/>
+<svg width="820" height="510" viewBox="0 0 820 510" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1.5" y="1.5" width="817" height="507" rx="14" fill="#1e1e2e" stroke="#45475a" stroke-width="2"/>
 <rect x="1.5" y="1.5" width="817" height="40" rx="14" fill="#181825"/>
 <rect x="1.5" y="26" width="817" height="16" fill="#181825"/>
 <circle cx="28" cy="21" r="6.5" fill="#f38ba8"/>
 <circle cx="50" cy="21" r="6.5" fill="#f9e2af"/>
 <circle cx="72" cy="21" r="6.5" fill="#a6e3a1"/>
-<text x="410.0" y="26" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="13" fill="#6c7086">Javier@github: ~</text>
-<text x="34" y="90" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#cdd6f4" xml:space="preserve">        .--.</text>
-<text x="34" y="114" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#cdd6f4" xml:space="preserve">       |o_o |</text>
-<text x="34" y="138" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#cdd6f4" xml:space="preserve">       |:_/ |</text>
-<text x="34" y="162" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#cdd6f4" xml:space="preserve">      //   \ \</text>
-<text x="34" y="186" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#cdd6f4" xml:space="preserve">     (|     | )</text>
-<text x="34" y="210" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#cdd6f4" xml:space="preserve">    /'\_   _/`\</text>
-<text x="34" y="234" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#cdd6f4" xml:space="preserve">    \___)=(___/</text>
-<text x="320" y="86" font-family="'JetBrains Mono','Courier New',monospace" font-size="20" font-weight="bold" fill="#cba6f7">Javier<tspan fill="#89b4fa">@github</tspan></text>
-<text x="320" y="100" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#6c7086">---------------------</text>
-<text x="320" y="130" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#fab387">OS</text>
-<text x="470" y="130" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#cdd6f4">Linux</text>
-<text x="320" y="158" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#fab387">Shell</text>
-<text x="470" y="158" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#cdd6f4">zsh + starship</text>
-<text x="320" y="186" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#fab387">Terminal</text>
-<text x="470" y="186" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#cdd6f4">Kitty</text>
-<text x="320" y="214" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#fab387">Editor</text>
-<text x="470" y="214" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#cdd6f4">VS Code / IntelliJ</text>
-<text x="320" y="242" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#fab387">Hosting</text>
-<text x="470" y="242" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#cdd6f4">servidor propio</text>
-<text x="320" y="270" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#fab387">Cuenta</text>
-<text x="470" y="270" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#cdd6f4">desde 2021</text>
-<text x="320" y="298" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#fab387">Estado</text>
-<text x="470" y="298" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" fill="#cdd6f4">cacharreando</text>
-<line x1="34" y1="332" x2="786" y2="332" stroke="#45475a" stroke-width="1"/>
-<text x="34" y="348" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" font-weight="bold" fill="#cba6f7">Tech</text>
-<rect x="40" y="364" width="64" height="30" rx="8" fill="#E76F00"/>
-<text x="72.0" y="384.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">Java</text>
-<rect x="114" y="364" width="118" height="30" rx="8" fill="#F7DF1E"/>
-<text x="173.0" y="384.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#11111b">JavaScript</text>
-<rect x="242" y="364" width="64" height="30" rx="8" fill="#E34F26"/>
-<text x="274.0" y="384.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">HTML</text>
-<rect x="316" y="364" width="55" height="30" rx="8" fill="#1572B6"/>
-<text x="343.5" y="384.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">CSS</text>
-<rect x="381" y="364" width="64" height="30" rx="8" fill="#0175C2"/>
-<text x="413.0" y="384.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">Dart</text>
-<rect x="455" y="364" width="91" height="30" rx="8" fill="#02569B"/>
-<text x="500.5" y="384.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">Flutter</text>
-<rect x="556" y="364" width="91" height="30" rx="8" fill="#00979D"/>
-<text x="601.5" y="384.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">Arduino</text>
-<rect x="657" y="364" width="73" height="30" rx="8" fill="#FCC624"/>
-<text x="693.5" y="384.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#11111b">Linux</text>
-<rect x="40" y="404" width="64" height="30" rx="8" fill="#4EAA25"/>
-<text x="72.0" y="424.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">Bash</text>
-<rect x="114" y="404" width="55" height="30" rx="8" fill="#F05032"/>
-<text x="141.5" y="424.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">Git</text>
-<rect x="179" y="404" width="82" height="30" rx="8" fill="#2496ED"/>
-<text x="220.0" y="424.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">Docker</text>
+<text x="410.0" y="26" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="13" fill="#6c7086">javier@m3ga-dev: ~</text>
+<text x="34" y="70" font-family="'JetBrains Mono','Courier New',monospace" font-size="15"><tspan fill="#a6e3a1">javier@m3ga-dev</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#89b4fa">~</tspan><tspan fill="#cdd6f4">$ whoami</tspan></text>
+<text x="34" y="96" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" font-weight="bold" fill="#cba6f7">Javier Ramírez</text>
+<text x="34" y="126" font-family="'JetBrains Mono','Courier New',monospace" font-size="15"><tspan fill="#a6e3a1">javier@m3ga-dev</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#89b4fa">~</tspan><tspan fill="#cdd6f4">$ neofetch</tspan></text>
+<text x="48" y="148" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#cdd6f4" xml:space="preserve">      .--.</text>
+<text x="48" y="170" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#cdd6f4" xml:space="preserve">     |o_o |</text>
+<text x="48" y="192" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#cdd6f4" xml:space="preserve">     |:_/ |</text>
+<text x="48" y="214" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#cdd6f4" xml:space="preserve">    //   \ \</text>
+<text x="48" y="236" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#cdd6f4" xml:space="preserve">   (|     | )</text>
+<text x="48" y="258" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#cdd6f4" xml:space="preserve">   /'\_   _/`\</text>
+<text x="48" y="280" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#cdd6f4" xml:space="preserve">   \___)=(___/</text>
+<text x="300" y="148" font-family="'JetBrains Mono','Courier New',monospace" font-size="16" font-weight="bold" fill="#cba6f7">javier@m3ga-dev</text>
+<text x="300" y="170" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#6c7086">-------------------</text>
+<text x="300" y="196" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#fab387">OS</text>
+<text x="452" y="196" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#cdd6f4">Linux</text>
+<text x="300" y="222" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#fab387">Shell</text>
+<text x="452" y="222" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#cdd6f4">zsh + starship</text>
+<text x="300" y="248" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#fab387">Terminal</text>
+<text x="452" y="248" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#cdd6f4">Kitty</text>
+<text x="300" y="274" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#fab387">Editor</text>
+<text x="452" y="274" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#cdd6f4">VS Code / IntelliJ</text>
+<text x="300" y="300" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#fab387">Hosting</text>
+<text x="452" y="300" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#cdd6f4">servidor propio</text>
+<text x="300" y="326" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#fab387">Cuenta</text>
+<text x="452" y="326" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#cdd6f4">desde 2021</text>
+<text x="300" y="352" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#fab387">Estado</text>
+<text x="452" y="352" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" fill="#cdd6f4">cacharreando</text>
+<text x="34" y="388" font-family="'JetBrains Mono','Courier New',monospace" font-size="15"><tspan fill="#a6e3a1">javier@m3ga-dev</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#89b4fa">~</tspan><tspan fill="#cdd6f4">$ cat tech.txt</tspan></text>
+<rect x="34" y="408" width="64" height="30" rx="8" fill="#E76F00"/>
+<text x="66.0" y="428.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">Java</text>
+<rect x="108" y="408" width="118" height="30" rx="8" fill="#F7DF1E"/>
+<text x="167.0" y="428.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#11111b">JavaScript</text>
+<rect x="236" y="408" width="64" height="30" rx="8" fill="#E34F26"/>
+<text x="268.0" y="428.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">HTML</text>
+<rect x="310" y="408" width="55" height="30" rx="8" fill="#1572B6"/>
+<text x="337.5" y="428.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">CSS</text>
+<rect x="375" y="408" width="64" height="30" rx="8" fill="#0175C2"/>
+<text x="407.0" y="428.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">Dart</text>
+<rect x="449" y="408" width="91" height="30" rx="8" fill="#02569B"/>
+<text x="494.5" y="428.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">Flutter</text>
+<rect x="550" y="408" width="91" height="30" rx="8" fill="#00979D"/>
+<text x="595.5" y="428.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">Arduino</text>
+<rect x="651" y="408" width="73" height="30" rx="8" fill="#FCC624"/>
+<text x="687.5" y="428.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#11111b">Linux</text>
+<rect x="34" y="448" width="64" height="30" rx="8" fill="#4EAA25"/>
+<text x="66.0" y="468.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">Bash</text>
+<rect x="108" y="448" width="55" height="30" rx="8" fill="#F05032"/>
+<text x="135.5" y="468.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">Git</text>
+<rect x="173" y="448" width="82" height="30" rx="8" fill="#2496ED"/>
+<text x="214.0" y="468.0" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="15" font-weight="bold" fill="#ffffff">Docker</text>
+<text x="34" y="494" font-family="'JetBrains Mono','Courier New',monospace" font-size="15"><tspan fill="#a6e3a1">javier@m3ga-dev</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#89b4fa">~</tspan><tspan fill="#cdd6f4">$ </tspan></text>
+<rect x="196" y="481" width="10" height="17" fill="#cba6f7"/>
 </svg>
