@@ -27,8 +27,6 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Javimega999&show_icons=true&theme=catppuccin_mocha&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Javimega999&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=8" />
 
 <br/><br/>
 
