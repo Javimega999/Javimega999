@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:cba6f7,100:89b4fa&text=Javimega999&fontColor=1e1e2e&fontSize=55&animation=fadeIn&section=header" width="100%"/>
 
-### 🐧 Aprendiendo a programar &nbsp;·&nbsp; cacharreando con Linux &nbsp;·&nbsp; self-hosting en casa 🏠
+### 🐧 Linux &nbsp;·&nbsp; self-hosting en casa &nbsp;·&nbsp; cacharreo constante 🏠
 
 <img src="https://komarev.com/ghpvc/?username=Javimega999&style=flat&color=cba6f7&label=Visitas" />
 
@@ -18,10 +18,10 @@
 
 ## 🔭 En qué ando
 
-- 🐧 Personalizando mi **Kubuntu** a mi gusto (Kitty + zsh + starship, con los dotfiles en Git)
+- 🐧 Personalizando mi **Linux** a mi gusto (terminal, temas, dotfiles en Git)
 - 🏠 Montando mi **servidor en casa** (self-hosting)
 - 📱 Cacharreando con **Android / Flutter** y **Arduino**
-- 💻 Aprendiendo a **programar** poco a poco, sin prisa
+- 💻 Siempre metido en algún **proyecto nuevo**
 
 ## 📊 Mis estadísticas
 
@@ -39,5 +39,5 @@
 ---
 
 <div align="center">
-<i>🚀 En constante aprendizaje</i>
+<i>🚀 Siempre cacharreando</i>
 </div>
