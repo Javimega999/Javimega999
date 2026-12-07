@@ -36,18 +36,6 @@
 
 </div>
 
-## 🏆 Trofeos
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Javimega999&theme=dracula&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" />
-</div>
-
-## 📈 Mi actividad
-
-<div align="center">
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Javimega999&bg_color=1e1e2e&color=cba6f7&line=cba6f7&point=89b4fa&area=true&hide_border=true" />
-</div>
-
 ---
 
 <div align="center">
