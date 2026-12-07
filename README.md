@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=800&color=CBA6F7&center=true&vCenter=true&width=600&height=65&lines=Hola%2C+soy+Javier+%F0%9F%91%8B;Linux+%26+self-hosting+%F0%9F%90%A7;Siempre+cacharreando+%F0%9F%9A%80" alt="typing"/>
+<img src="https://raw.githubusercontent.com/Javimega999/Javimega999/main/terminal.svg" width="720" alt="sobre mi"/>
 
 <br/>
 
@@ -16,22 +16,10 @@
 <img src="https://skillicons.dev/icons?i=java,js,html,css,flutter,androidstudio,arduino,linux,ubuntu,bash,git,github,docker,idea,vscode&perline=8" />
 </div>
 
-## 🔭 En qué ando
-
-- 🐧 Personalizando mi **Linux** a mi gusto (terminal, temas, dotfiles en Git)
-- 🏠 Montando mi **servidor en casa** (self-hosting)
-- 📱 Cacharreando con **Android / Flutter** y **Arduino**
-- 💻 Siempre metido en algún **proyecto nuevo**
-
-## 📊 Mis estadísticas
+## 📊 Mi racha
 
 <div align="center">
-
-
-<br/><br/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Javimega999&theme=catppuccin&hide_border=true" />
-
 </div>
 
 ---
