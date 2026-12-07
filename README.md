@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:cba6f7,100:89b4fa&text=Javier%20Ram%C3%ADrez&fontColor=1e1e2e&fontSize=48&animation=fadeIn&section=header" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=800&color=CBA6F7&center=true&vCenter=true&width=600&height=65&lines=Hola%2C+soy+Javier+%F0%9F%91%8B;Linux+%26+self-hosting+%F0%9F%90%A7;Siempre+cacharreando+%F0%9F%9A%80" alt="typing"/>
 
-### 🐧 Linux &nbsp;·&nbsp; self-hosting en casa &nbsp;·&nbsp; cacharreo constante 🏠
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=Javimega999&style=flat&color=cba6f7&label=Visitas" />
 
@@ -34,6 +34,18 @@
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Javimega999&theme=catppuccin&hide_border=true" />
 
+</div>
+
+## 🏆 Trofeos
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=Javimega999&theme=dracula&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" />
+</div>
+
+## 📈 Mi actividad
+
+<div align="center">
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Javimega999&bg_color=1e1e2e&color=cba6f7&line=cba6f7&point=89b4fa&area=true&hide_border=true" />
 </div>
 
 ---
